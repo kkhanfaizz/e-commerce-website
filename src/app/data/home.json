@@ -1,0 +1,112 @@
+{
+  "categoryShowcase": [
+    {
+        "title": "Find Your Perfect Fit",
+        "subtitle": "Explore Categories",
+        "items": [
+            {
+                "name": "Men",
+                "image":
+                "https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&w=800&q=80",
+                "link": "/category/men"
+            },
+            {
+                "name": "Women",
+                "image":
+                "https://images.unsplash.com/photo-1542060748-10c28b62716f?auto=format&fit=crop&w=800&q=80",
+                "link": "/category/women"
+            },
+            {
+                "name": "Accessories",
+                "image":
+                "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
+                "link": "/category/accessories"
+            },
+            {
+                "name": "Kids",
+                "image":
+                "https://images.unsplash.com/photo-1566454544259-f4b94c3d758c?auto=format&fit=crop&w=800&q=80",
+                "link": "/category/kids"
+            }
+        ]
+    }
+  ],
+
+  "featuredProducts": [
+    {
+        "title": "Featured Products",
+        "subtitle": "",
+        "items": [
+            {
+                "id": 1,
+                "name": "Classic Denim Jacket",
+                "price": "$49.99",
+                "image": "https://images.unsplash.com/photo-1738651875568-e3fcd55a366a?auto=format&fit=crop&w=500&h=500&q=80"
+            },
+            {
+                "id": 2,
+                "name": "Stylish Leather Boots",
+                "price": "$89.99",
+                "image": "https://images.unsplash.com/photo-1608256264403-74a5ab98311e?auto=format&fit=crop&w=500&h=500&q=80"
+            },
+            {
+                "id": 3,
+                "name": "Casual White Shirt",
+                "price": "$29.99",
+                "image": "https://images.unsplash.com/photo-1603252109612-24fa03d145c8?auto=format&fit=crop&w=500&h=500&q=80"
+            },
+            {
+                "id": 4,
+                "name": "Slim Fit Chinos",
+                "price": "$39.99",
+                "image": "https://images.unsplash.com/photo-1648111145274-a3c1b196f2d2?auto=format&fit=crop&w=500&h=500&q=80"
+            },
+            {
+                "id": 5,
+                "name": "Elegant Silk Scarf",
+                "price": "$19.99",
+                "image": "https://images.unsplash.com/photo-1606603051101-5b937557af29?auto=format&fit=crop&w=500&h=500&q=80"
+            },
+            {
+                "id": 6,
+                "name": "Comfort Sneakers",
+                "price": "$59.99",
+                "image": "https://images.unsplash.com/photo-1759306188476-99169b6259e3?auto=format&fit=crop&w=500&h=500&q=80"
+            }
+        ]
+    }
+  ],
+
+  "seasonalSale": [
+    {
+        "title": "Seasonal Sale",
+        "subtitle": "Limited Offers",
+        "items":[
+            {
+                "id": 1,
+                "name": "Floral Summer Dress",
+                "price": "$49.99",
+                "image": "https://images.unsplash.com/photo-1760172551779-5bd7f920a54b?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                "id": 2,
+                "name": "Men's Casual Shirt",
+                "price": "$39.99",
+                "image": "https://images.unsplash.com/photo-1603251579431-8041402bdeda?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                "id": 3,
+                "name": "Kids Sneakers",
+                "price": "$29.99",
+                "image": "https://images.unsplash.com/photo-1707013537977-90e0a6cfa484?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                "id": 4,
+                "name": "Women’s Handbag",
+                "price": "$59.99",
+                "image": "https://images.unsplash.com/photo-1574271143443-3a7b2e7a36bd?auto=format&fit=crop&w=600&q=80"
+            }
+        ]
+    }
+  ]
+}

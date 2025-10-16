@@ -1,0 +1,188 @@
+{
+  "title": "Shop the Latest Collection",
+  "subtitle": "Fresh drops for your streetwear lifestyle",
+  "filters": ["All", "Men", "Women", "Accessories", "Sale"],
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic White T-Shirt",
+      "category": "men",
+      "subcategory": "t-shirts",
+      "price": "$25.00",
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.5,
+      "description": "Soft cotton t-shirt for everyday comfort."
+    },
+    {
+      "id": 2,
+      "name": "Slim Fit Jeans",
+      "category": "men",
+      "subcategory": "jeans",
+      "price": "$49.00",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.2,
+      "description": "Classic denim jeans with a modern slim fit."
+    },
+    {
+      "id": 3,
+      "name": "Hooded Sweatshirt",
+      "category": "men",
+      "subcategory": "hoodies",
+      "price": "$39.99",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "description": "Warm fleece hoodie with adjustable drawstring."
+    },
+    {
+      "id": 4,
+      "name": "Leather Jacket",
+      "category": "men",
+      "subcategory": "jackets",
+      "price": "$120.00",
+      "image": "https://images.unsplash.com/photo-1738651875568-e3fcd55a366a?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "description": "Premium leather jacket for a bold look."
+    },
+    {
+      "id": 5,
+      "name": "Casual Sneakers",
+      "category": "men",
+      "subcategory": "sneakers",
+      "price": "$59.00",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "description": "Lightweight sneakers perfect for everyday wear."
+    },
+    {
+      "id": 6,
+      "name": "Floral Summer Dress",
+      "category": "women",
+      "subcategory": "dresses",
+      "price": "$69.00",
+      "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.4,
+      "description": "Light and breezy floral dress for sunny days."
+    },
+    {
+      "id": 7,
+      "name": "Denim Jacket",
+      "category": "women",
+      "subcategory": "jackets",
+      "price": "$85.00",
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.3,
+      "description": "Timeless denim jacket that never goes out of style."
+    },
+    {
+      "id": 8,
+      "name": "High-Waist Jeans",
+      "category": "women",
+      "subcategory": "jeans",
+      "price": "$55.00",
+      "image": "https://images.unsplash.com/photo-1608256264403-74a5ab98311e?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.5,
+      "description": "Comfortable high-rise jeans with stretch fabric."
+    },
+    {
+      "id": 9,
+      "name": "Silk Blouse",
+      "category": "women",
+      "subcategory": "tops",
+      "price": "$45.00",
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "description": "Elegant silk blouse perfect for formal occasions."
+    },
+    {
+      "id": 10,
+      "name": "Running Sneakers",
+      "category": "women",
+      "subcategory": "sneakers",
+      "price": "$79.00",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "description": "Lightweight sneakers for running or casual wear."
+    },
+    {
+      "id": 11,
+      "name": "Kids Cotton T-Shirt",
+      "category": "kids",
+      "subcategory": "t-shirts",
+      "price": "$19.00",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.4,
+      "description": "Soft cotton t-shirt made for comfort and fun."
+    },
+    {
+      "id": 12,
+      "name": "Kids Denim Shorts",
+      "category": "kids",
+      "subcategory": "shorts",
+      "price": "$24.00",
+      "image": "https://images.unsplash.com/photo-1738651875568-e3fcd55a366a?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.3,
+      "description": "Stylish denim shorts for playful summer days."
+    },
+    {
+      "id": 13,
+      "name": "Kids Hoodie",
+      "category": "kids",
+      "subcategory": "hoodies",
+      "price": "$35.00",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "description": "Warm hoodie for cozy evenings and outdoor play."
+    },
+    {
+      "id": 14,
+      "name": "Kids Sneakers",
+      "category": "kids",
+      "subcategory": "shoes",
+      "price": "$42.00",
+      "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.5,
+      "description": "Durable sneakers made for active kids."
+    },
+    {
+      "id": 15,
+      "name": "Leather Belt",
+      "category": "accessories",
+      "subcategory": "belts",
+      "price": "$35.00",
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.4,
+      "description": "Genuine leather belt with silver buckle."
+    },
+    {
+      "id": 16,
+      "name": "Aviator Sunglasses",
+      "category": "accessories",
+      "subcategory": "sunglasses",
+      "price": "$59.00",
+      "image": "https://images.unsplash.com/photo-1608256264403-74a5ab98311e?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "description": "Stylish sunglasses with UV protection."
+    },
+    {
+      "id": 17,
+      "name": "Digital Watch",
+      "category": "accessories",
+      "subcategory": "watches",
+      "price": "$99.00",
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "description": "Modern digital watch with sleek design."
+    },
+    {
+      "id": 18,
+      "name": "Canvas Backpack",
+      "category": "accessories",
+      "subcategory": "bags",
+      "price": "$75.00",
+      "image": "https://images.unsplash.com/photo-1608256264403-74a5ab98311e?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "description": "Durable and spacious canvas backpack."
+    }
+  ]
+
+}
